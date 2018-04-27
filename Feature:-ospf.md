@@ -1,4 +1,4 @@
-The `ospf` feature allows you to configure the basic settings for a router.
+The `ospf` feature allows you to configure the OSPF settings for a router.
 
 ## OSPF settings
 ~~~ ini
