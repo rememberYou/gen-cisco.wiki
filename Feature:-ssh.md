@@ -1,6 +1,6 @@
 The `ssh` feature allows you to configure the SSH settings for a switch and/or router.
 
-## Basic settings
+## SSH settings
 ~~~ ini
 [ssh]
 domain=cisco.com
