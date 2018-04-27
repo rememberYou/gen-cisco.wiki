@@ -10,7 +10,7 @@ them. Similarly, in case the desired protocol is not in the list, you can easily
 * OSPF ✓
 * NAT ✗
 * NTP ✗
-* RIP ✗
+* RIP ✓
 * SSH ✓
 * VLAN ✗
 
