@@ -1,7 +1,7 @@
 The `ospf` feature allows you to configure the OSPF settings for a router.
 
 ## OSPF settings
-~~~ ini
+~~~ yaml
 ospf:
   process: 1
   id: 1.1.1.1
