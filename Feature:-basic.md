@@ -2,21 +2,30 @@ The `basic` feature allows you to configure the basic settings for a switch and/
 
 ## Router
 ### Basic settings
-~~~ ini
-[basic]
-hostname=R1
-disable-dns=true
-password-encryption=true
-banner=The router is for authorized personnel only.
+~~~ yml
+basic:
+  name: R1
+  disable_dns: True
+  password_encryption: True
+  banner: The router is for authorized personnel only.
+  interfaces:
+    - interface: G0/0
+      ip: 172.16.20.1 255.255.255.128
+      description: Link to the Fa0/1 interface.
+      activate: True
+    - interface: S0/0/0
+      ip: 209.165.200.225 255.255.255.252
+      description: Link to the Fa0/2 interface.
+      activate: True
 ~~~
 
 ## Switch
 ### Basic settings
-~~~ ini
-[basic]
-hostname=SW1
-disable-dns=true
-password-encryption=true
-banner=The switch is for authorized personnel only.
-gateway=192.168.1.1
+~~~ yml
+basic:
+  name: SW1
+  disable_dns: True
+  password_encryption: True
+  banner: The switch is for authorized personnel only.
+  gateway: 192.168.1.1
 ~~~
