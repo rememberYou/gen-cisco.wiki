@@ -30,10 +30,6 @@ basic:
       #  1000: Force 1000 Mbps operation
       #  auto: Enable AUTO speed configuration 
       speed: auto
-      # Available values:
-      #  inside: Inside interface for address translation
-      #  outside: Outside interface for address translation
-      nat: inside
   # Configures static routes
   routes:
     # <destination network address> <subnet mask> <next hop address or interface name>
