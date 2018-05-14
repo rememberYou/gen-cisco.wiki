@@ -15,14 +15,28 @@ basic:
   # Configures interfaces
   interfaces:
     - interface: G0/0
+      # <ip address> <subnet mask>
       ip: 172.16.20.1 255.255.255.128
       description: Link to the Fa0/1 interface.
       activate: True
+      # Available values:
+      #  auto: Enable AUTO duplex configuration
+      #  full: Force full duplex operation
+      #  half: Force half-duplex operation
       duplex: auto
+      # Available values:
+      #  10: Force 10 Mbps operation
+      #  100: Force 100 Mbps operation
+      #  1000: Force 1000 Mbps operation
+      #  auto: Enable AUTO speed configuration 
       speed: auto
+      # Available values:
+      #  inside: Inside interface for address translation
+      #  outside: Outside interface for address translation
       nat: inside
   # Configures static routes
   routes:
+    # <destination network address> <subnet mask> <next hop address or interface name>
     - route: 172.16.18.0 255.255.255.0 10.1.0.10
     - route: 172.16.19.0 255.255.255.0 10.1.0.20
     # Default
@@ -60,8 +74,17 @@ basic:
   interfaces:
     - interface: F0/1
       description: Link to Fa0/1 interface.
-      # duplex: auto
-      # speed: auto
+      # Available values:
+      #  auto: Enable AUTO duplex configuration
+      #  full: Force full duplex operation
+      #  half: Force half-duplex operation
+      duplex: auto
+      # Available values:
+      #  10: Force 10 Mbps operation
+      #  100: Force 100 Mbps operation
+      #  1000: Force 1000 Mbps operation
+      #  auto: Enable AUTO speed configuration 
+      speed: auto
       activate: True
   # Configures VLANs
   vlans:
@@ -78,8 +101,8 @@ basic:
     utc: -6
   # Switching Database Manager
   sdm:
-    # Available value:
-    #  default
-    #  qos
+    # Available values:
+    #  default: Default bias
+    #  qos: Qos bias
     bias: default
 ~~~
