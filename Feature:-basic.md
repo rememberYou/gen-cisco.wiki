@@ -84,6 +84,9 @@ basic:
       activate: True
   # Configures VLANs
   vlans:
+    # Available values:
+    #  1-4094
+    # <VLAN IDs> <name>
     10: Users
     20: Voice
     30: Management
