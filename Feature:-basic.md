@@ -20,15 +20,15 @@ basic:
       description: Link to the Fa0/1 interface.
       activate: True
       # Available values:
-      #  auto: Enable AUTO duplex configuration
-      #  full: Force full duplex operation
-      #  half: Force half-duplex operation
+      #   auto: Enable AUTO duplex configuration
+      #   full: Force full duplex operation
+      #   half: Force half-duplex operation
       duplex: auto
       # Available values:
-      #  10: Force 10 Mbps operation
-      #  100: Force 100 Mbps operation
-      #  1000: Force 1000 Mbps operation
-      #  auto: Enable AUTO speed configuration 
+      #   10: Force 10 Mbps operation
+      #   100: Force 100 Mbps operation
+      #   1000: Force 1000 Mbps operation
+      #   auto: Enable AUTO speed configuration 
       speed: auto
   # Configures static routes
   routes:
@@ -71,22 +71,22 @@ basic:
     - interface: F0/1
       description: Link to Fa0/1 interface.
       # Available values:
-      #  auto: Enable AUTO duplex configuration
-      #  full: Force full duplex operation
-      #  half: Force half-duplex operation
+      #   auto: Enable AUTO duplex configuration
+      #   full: Force full duplex operation
+      #   half: Force half-duplex operation
       duplex: auto
       # Available values:
-      #  10: Force 10 Mbps operation
-      #  100: Force 100 Mbps operation
-      #  1000: Force 1000 Mbps operation
-      #  auto: Enable AUTO speed configuration 
+      #   10: Force 10 Mbps operation
+      #   100: Force 100 Mbps operation
+      #   1000: Force 1000 Mbps operation
+      #   auto: Enable AUTO speed configuration 
       speed: auto
       activate: True
   # Configures VLANs
   vlans:
-    # Available values:
-    #  1-4094
     # <VLAN IDs> <name>
+    # Available values:
+    #   <1-4094>
     10: Users
     20: Voice
     30: Management
