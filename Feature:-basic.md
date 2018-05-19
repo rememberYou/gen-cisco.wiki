@@ -48,6 +48,9 @@ basic:
     boot_config: True
     # Enables Cisco IOS image resilience
     boot_image: True
+  # Configure virtual private dial-up network
+  vpdn: True
+
 ~~~
 
 ---
