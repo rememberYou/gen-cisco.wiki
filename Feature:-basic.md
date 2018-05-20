@@ -48,6 +48,8 @@ basic:
     boot_config: True
     # Enables Cisco IOS image resilience
     boot_image: True
+  # Sets global LLDP configuration subcommands
+  lldp: True
   # Configure virtual private dial-up network
   vpdn: True
 
@@ -107,4 +109,6 @@ basic:
     #  default: Default bias
     #  qos: Qos bias
     bias: default
+  # Sets global LLDP configuration subcommands
+  lldp: True
 ~~~
