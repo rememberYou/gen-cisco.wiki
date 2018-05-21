@@ -89,12 +89,15 @@ basic:
       activate: True
   # Configures VLANs
   vlans:
-    # <VLAN IDs> <name>
     # Available values:
     #   <1-4094>
-    10: Users
-    20: Voice
-    30: Management
+    - id: 10
+      name: Users
+      remote_span: True
+    - id: 20
+      name: Voice
+    - id: 30
+      name: Management
   # Sets MultiLayer Switching
   mls: True
   # Sets global CDP configuration subcommands
