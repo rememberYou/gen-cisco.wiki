@@ -18,6 +18,9 @@ basic:
       # <ip address> <subnet mask>
       ip: 172.16.20.1 255.255.255.128
       description: Link to the Fa0/1 interface.
+      lldp:
+        receive: True
+        transmit: True
       activate: True
       # Available values:
       #   auto: Enable AUTO duplex configuration
@@ -86,6 +89,9 @@ basic:
       #   1000: Force 1000 Mbps operation
       #   auto: Enable AUTO speed configuration 
       speed: auto
+      lldp:
+        receive: True
+        transmit: True
       activate: True
   # Configures VLANs
   vlans:
