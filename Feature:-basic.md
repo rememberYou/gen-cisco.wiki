@@ -18,6 +18,8 @@ basic:
       # <ip address> <subnet mask>
       ip: 172.16.20.1 255.255.255.128
       description: Link to the Fa0/1 interface.
+      # Point-to-Point Protocol over Ethernet
+      pppoe: True
       lldp:
         receive: True
         transmit: True
