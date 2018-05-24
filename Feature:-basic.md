@@ -29,7 +29,7 @@ basic:
       #   1000: Force 1000 Mbps operation
       #   auto: Enable AUTO speed configuration 
       speed: auto
-      # MAC address for interface
+      # Sets MAC address for interface
       mac-address: 0000.0000.0001
       # Point-to-Point Protocol over Ethernet
       pppoe: True
