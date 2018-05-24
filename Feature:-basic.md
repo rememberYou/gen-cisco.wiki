@@ -18,12 +18,6 @@ basic:
       # <ip address> <subnet mask>
       ip: 172.16.20.1 255.255.255.128
       description: Link to the Fa0/1 interface.
-      # Point-to-Point Protocol over Ethernet
-      pppoe: True
-      lldp:
-        receive: True
-        transmit: True
-      activate: True
       # Available values:
       #   auto: Enable AUTO duplex configuration
       #   full: Force full duplex operation
@@ -35,6 +29,14 @@ basic:
       #   1000: Force 1000 Mbps operation
       #   auto: Enable AUTO speed configuration 
       speed: auto
+      # MAC address for interface
+      mac-address 0000.0000.0001
+      # Point-to-Point Protocol over Ethernet
+      pppoe: True
+      lldp:
+        receive: True
+        transmit: True
+      activate: True
   # Configures static routes
   routes:
     # <destination network address> <subnet mask> <next hop address or interface name>
