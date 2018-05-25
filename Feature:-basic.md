@@ -31,6 +31,10 @@ basic:
       speed: auto
       # Sets MAC address for interface
       mac-address: 0000.0000.0001
+      # Sets the interface throughput delay in tens of microseconds
+      # Available values:
+      #   <1-167772151>
+      delay: 10
       # Point-to-Point Protocol over Ethernet
       pppoe: True
       lldp:
