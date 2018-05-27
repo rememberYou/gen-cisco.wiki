@@ -40,6 +40,10 @@ basic:
       lldp:
         receive: True
         transmit: True
+      # Configure PA level transmit ring limit
+      # Available values:
+      #   <1-32767>
+      ring_limit: 3
       activate: True
   # Configures static routes
   routes:
@@ -100,6 +104,10 @@ basic:
       lldp:
         receive: True
         transmit: True
+      # Configure PA level transmit ring limit
+      # Available values:
+      #   <1-32767>
+      ring_limit: 3
       activate: True
   # Configures VLANs
   vlans:
