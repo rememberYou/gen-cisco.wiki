@@ -18,6 +18,10 @@ basic:
       # <ip address> <subnet mask>
       ip: 172.16.20.1 255.255.255.128
       description: Link to the Fa0/1 interface.
+      # Sets ARP cache timeout
+      # Available values:
+      #   <1-2147483>
+      arp_timeout: 10
       # Available values:
       #   auto: Enable AUTO duplex configuration
       #   full: Force full duplex operation
