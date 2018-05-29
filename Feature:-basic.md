@@ -99,6 +99,8 @@ basic:
       #   full: Force full duplex operation
       #   half: Force half-duplex operation
       duplex: auto
+      # Set Media Dependent Interface with Crossover
+      mdix: auto
       # Available values:
       #   10: Force 10 Mbps operation
       #   100: Force 100 Mbps operation
