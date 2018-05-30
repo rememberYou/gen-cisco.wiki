@@ -114,6 +114,10 @@ basic:
       # Available values:
       #   <1-32767>
       ring_limit: 3
+      # Set broadcast storm suppression level on this interface
+      # Available values:
+      #   <0.0-100.0>
+      bstorm_level: 1.0
       activate: True
   # Configures VLANs
   vlans:
