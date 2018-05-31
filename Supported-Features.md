@@ -20,3 +20,4 @@ them. Similarly, in case the desired protocol is not in the list, you can easily
 * Special ✓
 * SSH ✓
 * STP ✓
+* VTP ✓
