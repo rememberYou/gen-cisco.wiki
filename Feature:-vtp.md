@@ -11,9 +11,9 @@ vtp:
   #   server: Set the device to server mode
   #   transparent: Set the device to transparent mode
   mode: server
-  # Set the password for the VTP domain (max 64 characters)
+  # Sets the password for the VTP domain (max 64 characters)
   password: cisco
-  # Set the VTP version
+  # Sets the VTP version
   # Available values:
   #   1: Version 1
   #   2: Version 2
