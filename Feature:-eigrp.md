@@ -9,7 +9,7 @@ eigrp:
   process: 1
   # Supress routing updates on an interface
   passive_interface: Gi0/0
-  # Specify a neighbor router
+  # Specifies a neighbor router
   networks:
     # <network> <wild card bits>
     - network: 192.168.0.0 0.0.0.255
