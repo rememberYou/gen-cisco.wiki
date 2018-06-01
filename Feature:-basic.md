@@ -4,9 +4,9 @@ The `basic` feature allows you to configure the basic settings for a switch and/
 ### Basic settings
 ~~~ yml
 basic:
-  # Configure the name of the router
+  # Configures the name of the router
   name: R1
-  # Disable DNS Lookup
+  # Disables DNS Lookup
   disable_dns: True
   # Encrypts system passwords
   password_encryption: True
@@ -58,7 +58,7 @@ basic:
     - route: 0.0.0.0 0.0.0.0 10.1.0.30
   # Sets global CDP configuration subcommands
   cdp: True
-  # Configure time-of-day clock
+  # Configures time-of-day clock
   timezone:
     name: CST
     utc: -6
@@ -80,9 +80,9 @@ basic:
 ### Basic settings
 ~~~ yml
 basic:
- # Configure the name of the router
+ # Configures the name of the router
   name: SW1
-  # Disable DNS Lookup
+  # Disables DNS Lookup
   disable_dns: True
   # Encrypts system passwords
   password_encryption: True
@@ -110,11 +110,11 @@ basic:
       lldp:
         receive: True
         transmit: True
-      # Configure PA level transmit ring limit
+      # Configures PA level transmit ring limit
       # Available values:
       #   <1-32767>
       ring_limit: 3
-      # Set broadcast storm suppression level on this interface
+      # Sets broadcast storm suppression level on this interface
       # Available values:
       #   <0.0-100.0>
       bstorm_level: 1.0
@@ -134,7 +134,7 @@ basic:
   mls: True
   # Sets global CDP configuration subcommands
   cdp: True
-  # Configure time-of-day clock
+  # Configures time-of-day clock
   timezone:
     name: CST
     utc: -6
