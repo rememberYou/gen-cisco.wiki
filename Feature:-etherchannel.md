@@ -10,7 +10,7 @@ etherchannel:
       # Available values:
       #   <1-6>
       cgroup: 1
-      # Sets the EtherChannel Mode of the interface
+      # Sets the EtherChannel mode of the interface
       # Available values:
       #   active: Enable LACP unconditionally
       #   auto: Enable PAgP only if a PAgP device is detected
