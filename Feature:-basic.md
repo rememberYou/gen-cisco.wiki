@@ -44,7 +44,7 @@ basic:
       lldp:
         receive: True
         transmit: True
-      # Configure PA level transmit ring limit
+      # Configures PA level transmit ring limit
       # Available values:
       #   <1-32767>
       ring_limit: 3
